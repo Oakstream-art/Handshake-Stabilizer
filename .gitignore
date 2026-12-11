@@ -2,8 +2,7 @@
 **/settings.json
 **/user_model.json
 
-# Compiled app & third-party Interception driver binaries (downloaded separately)
-dist/HandshakeStabilizer.exe
+# Third-party Interception driver binaries (downloaded separately from oblitum/Interception)
 dist/interception.dll
 dist/Interception_Driver/
 
