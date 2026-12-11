@@ -1,0 +1,16 @@
+# Personal runtime settings & learned models
+**/settings.json
+**/user_model.json
+
+# Compiled app & third-party Interception driver binaries (downloaded separately)
+dist/HandshakeStabilizer.exe
+dist/interception.dll
+dist/Interception_Driver/
+
+# Temporary test executables & OS/IDE files
+tests/*.exe
+*.user
+*.suo
+.vs/
+Thumbs.db
+desktop.ini

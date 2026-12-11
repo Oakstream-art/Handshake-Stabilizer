@@ -1,0 +1,32 @@
+============================================================
+  HANDSHAKE STABILIZER V3 - GUÍA RÁPIDA (PORTABLE USB)
+============================================================
+
+AVISO IMPORTANTE (ANTI-CHEAT):
+  Esta herramienta fue creada para ayudar a personas con
+  discapacidades motoras/temblores en Windows y juegos OFFLINE
+  de un jugador. Muchos sistemas anti-cheat de juegos online
+  pueden detectar la intercepción del mouse como trampa (cheat)
+  y provocar un baneo. Su uso en juegos online queda bajo tu
+  propia responsabilidad.
+
+1. USO NORMAL (Escritorio, Diseño, Apps y Juegos 2D)
+   - Copiá toda esta carpeta a la PC (o ejecutala desde USB).
+   - Abrí "HandshakeStabilizer.exe" (no necesita instalación).
+   - En "Modo:", usá "Escritorio y Apps".
+   - Presioná F8 en cualquier momento (incluso dentro de un juego)
+     para encender o apagar el estabilizador.
+
+2. MODO GAMING (Juegos 3D / Raw Input / DirectInput Offline)
+   - Paso único en la PC:
+     1) Hacé doble clic en "Instalar_Driver_Gaming.bat".
+     2) Aceptá el permiso de Administrador cuando Windows lo pida.
+     3) Reiniciá la PC.
+   - Después de reiniciar:
+     1) Abrí "HandshakeStabilizer.exe".
+     2) En "Modo:", elegí "Gaming (Driver Interception)".
+     3) Encendé el estabilizador (botón verde o tecla F8) y abrí tu juego offline.
+
+3. DESINSTALAR EL DRIVER (si alguna vez hace falta)
+   - Ejecutá "Desinstalar_Driver_Gaming.bat" y reiniciá la PC.
+============================================================
