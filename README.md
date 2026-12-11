@@ -8,6 +8,10 @@
 - **Portable USB-Ready:** Just one lightweight `.exe` (`~109 KB`)—no installer.
 - **Older PC Friendly:** Uses `< 0.2%` CPU and `< 0.05 ms` latency.
 
+![Handshake Stabilizer V3 — Raw Hand Tremor (Red) vs. Stabilized Output (Green)](assets/preview.png)
+
+[▶ Watch Demo Video (MP4)](assets/demo.mp4)
+
 > **⚠️ Important Disclaimer (Anti-Cheat & Online Games):**  
 > This app is an accessibility tool made for **Windows Desktop and offline / single-player games**. Because it intercepts mouse input (especially in **Gaming (Interception Driver)** mode), online multiplayer anti-cheats may flag it as a cheat and ban your account. **Any use in online games is strictly at your own risk.**
 

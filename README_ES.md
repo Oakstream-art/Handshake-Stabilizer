@@ -8,6 +8,10 @@
 - **Portable para USB:** Un único archivo `.exe` liviano (`~109 KB`), sin instalador.
 - **Apto para PCs antiguas:** Usa `< 0.2%` de CPU y `< 0.05 ms` de latencia.
 
+![Handshake Stabilizer V3 — Temblor Crudo (Rojo) vs. Salida Estabilizada (Verde)](assets/preview.png)
+
+[▶ Ver Video Demo (MP4)](assets/demo.mp4)
+
 > **⚠️ Aviso Importante (Anti-Cheat y Juegos Online):**  
 > Esta aplicación fue creada para ayudar en **Windows y juegos offline de un jugador**. Debido a que intercepta el movimiento del mouse (especialmente en el modo **Gaming (Driver Interception)**), los sistemas anti-cheat de juegos online pueden detectarlo como trampa (cheat) y banear la cuenta. **Su uso en juegos online queda estrictamente bajo tu propia responsabilidad.**
 
